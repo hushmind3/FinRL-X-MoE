@@ -1,5 +1,10 @@
 # FinRL-X Trading Lab
 
+![FinRL-X Trading Lab — 소스 구성도](docs/media/source-map.svg)
+
+> **소스 구성도:** [원본 코드](https://github.com/hushmind3/FinRL-X-MoE/blob/af8c20fb738614d48b3a4c54f59476dd6a5789ab/frontend/src/App.tsx)를 기반으로 작성했습니다. 실제 실행 화면이나 기능 동작을 검증한 스크린샷이 아닙니다.
+
+
 새 프로젝트의 백엔드와 프론트엔드는 이 폴더에 있습니다. 예전 앱 폴더는 참조하지 않습니다.
 
 ## 구조
